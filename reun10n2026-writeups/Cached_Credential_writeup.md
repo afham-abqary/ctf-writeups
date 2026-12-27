@@ -2,7 +2,7 @@
 
 Crypto / password cracking, medium, 250 pts.
 
-Flag / answer: `monkeydragon`
+Flag / answer: `rectf26{monkeydragon}`
 
 ## What they gave me
 
@@ -48,7 +48,7 @@ hashcat -m 1000 -a 1 e34f0031dacd2fffb522000d3955b748 words.txt words.txt
 
 `-a 1` glues every word from list1 with every word from list2 and the same list twice gives all pairs. On a GPU it's instant. But the python version was better for actually seeing what NTLM is.
 
-Answer: `monkeydragon`
+Answer: `rectf26{monkeydragon}`
 
 ## Notes
 
