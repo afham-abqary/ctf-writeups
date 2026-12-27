@@ -20,7 +20,7 @@ One running theme in the flags, a bunch of them spell out "X is not encryption" 
 | [Bundle](Bundle_writeup.md) | Misc (zip) | Easy | 100 | `rectf26{z1p_crypt0_15_n0t_3ncrypt10n}` |
 | [Field Note](Field_Note_writeup.md) | Mobile (APK) | Easy | 100 | `rectf26{4pks_4r3_z1p_f1l3s_w1th_4_d3x}` |
 | [Note Taker](Note_Taker_writeup.md) | Pwn (ret2win) | Easy | 100 | `rectf26{b45be921e1a96b6e93fb36e14a5591aa}` |
-| [Cached Credential](Cached_Credential_writeup.md) | Crypto (NTLM) | Medium | 250 | `monkeydragon` |
+| [Cached Credential](Cached_Credential_writeup.md) | Crypto (NTLM) | Medium | 250 | `rectf26{monkeydragon}` |
 | [flowbench](Flowbench_writeup.md) | Web (Python RCE) | Medium | 250 | `rectf26{631076db4035875aacda7d0eaa34dfe7}` |
 | [paperdesk expressions](Paperdesk_Expressions_writeup.md) | Misc (JS vm escape) | Hard | 500 | `rectf26{b7716a96d070b5f6ac0792e4c726d963}` |
 | [paperdesk console (ruby)](Paperdesk_Console_Ruby_writeup.md) | Misc (Ruby escape) | Hard | 500 | `rectf26{ba9bfc829fe1da1c7672de04bd40f48c}` |
